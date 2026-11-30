@@ -122,7 +122,7 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=Z_YEkoJ5jO8"
         }
       ],
-      "analyzed_at": "2026-12-01 02:51",
+      "analyzed_at": "2026-12-01 03:53",
       "subs_delta": 0
     },
     {
@@ -131,29 +131,29 @@ window.DATA = {
       "channel_id": "UC29M9AGVR19NtIrAHsjx-XA",
       "subscribers": 9720,
       "sampled": 20,
-      "avg_views": 7852,
+      "avg_views": 7864,
       "median_views": 4813,
       "uploads_30d": 20,
-      "views_30d": 157044,
+      "views_30d": 157293,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 56524,
+          "views": 56730,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
         },
         {
           "title": "왜 다들 예쁘냐고 따지자 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #제나",
-          "views": 19257,
+          "views": 19268,
           "date": "2026-11-27",
           "duration": 35,
           "url": "https://www.youtube.com/watch?v=af2Xzwyh3QE"
         },
         {
           "title": "리브가 고기 굽다 불이 나자 리센느 원이의 반응ㅋㅋ #리센느 #rescene #원이",
-          "views": 11282,
+          "views": 11272,
           "date": "2026-11-27",
           "duration": 33,
           "url": "https://www.youtube.com/watch?v=iH8nRBegfJk"
@@ -183,7 +183,7 @@ window.DATA = {
         },
         {
           "title": "진실을 말하게 하는 인형을 리센느에게 써 보면 생기는 일ㅋㅋ #리센느 #RESCENE #리마인",
-          "views": 67,
+          "views": 71,
           "date": "2026-11-30",
           "duration": 43,
           "url": "https://www.youtube.com/watch?v=cdn57OKSm5A"
@@ -204,28 +204,28 @@ window.DATA = {
         },
         {
           "title": "메이가 민증 없다고 놀리자 리센느 막내 제나가 한 일#RESCENE #리센느 #kpop #shorts",
-          "views": 1454,
+          "views": 1481,
           "date": "2026-11-28",
           "duration": 42,
           "url": "https://www.youtube.com/watch?v=SzQmRuNSxP8"
         },
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 56524,
+          "views": 56730,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
         },
         {
           "title": "리브가 고기 굽다 불이 나자 리센느 원이의 반응ㅋㅋ #리센느 #rescene #원이",
-          "views": 11282,
+          "views": 11272,
           "date": "2026-11-27",
           "duration": 33,
           "url": "https://www.youtube.com/watch?v=iH8nRBegfJk"
         },
         {
           "title": "왜 다들 예쁘냐고 따지자 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #제나",
-          "views": 19257,
+          "views": 19268,
           "date": "2026-11-27",
           "duration": 35,
           "url": "https://www.youtube.com/watch?v=af2Xzwyh3QE"
@@ -245,7 +245,7 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=3R5q8fDDXNc"
         }
       ],
-      "analyzed_at": "2026-12-01 02:51",
+      "analyzed_at": "2026-12-01 03:54",
       "subs_delta": 0
     },
     {
@@ -261,7 +261,7 @@ window.DATA = {
       "shorts_ratio": 0,
       "top_videos": [],
       "recent_videos": [],
-      "analyzed_at": "2026-12-01 02:51",
+      "analyzed_at": "2026-12-01 03:54",
       "subs_delta": 0
     },
     {
@@ -270,10 +270,10 @@ window.DATA = {
       "channel_id": "UC-bwcXoKPzMsfEBs1EvO3oA",
       "subscribers": 3690,
       "sampled": 20,
-      "avg_views": 2993,
+      "avg_views": 3014,
       "median_views": 2392,
       "uploads_30d": 20,
-      "views_30d": 59867,
+      "views_30d": 60292,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
@@ -284,18 +284,18 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=IvXaCB_BEow"
         },
         {
-          "title": "정국·지민 화보를 본 RM·슈가 반응ㅋㅋ #방탄소년단 #bts #RM #슈가",
-          "views": 4492,
-          "date": "2026-11-24",
-          "duration": 31,
-          "url": "https://www.youtube.com/watch?v=-Txr2JCaDN0"
-        },
-        {
           "title": "제시어가 \"잘생겼다\"일 때 BTS 진에게 생기는 일ㅋㅋ #방탄소년단 #bts #진 #지민",
-          "views": 4462,
+          "views": 4735,
           "date": "2026-11-30",
           "duration": 22,
           "url": "https://www.youtube.com/watch?v=IQM6rChB8l0"
+        },
+        {
+          "title": "정국·지민 화보를 본 RM·슈가 반응ㅋㅋ #방탄소년단 #bts #RM #슈가",
+          "views": 4495,
+          "date": "2026-11-24",
+          "duration": 31,
+          "url": "https://www.youtube.com/watch?v=-Txr2JCaDN0"
         },
         {
           "title": "질문 좀 하라고 했더니 BTS 진이 한 질문ㅋㅋ #방탄소년단 #bts #진",
@@ -315,21 +315,21 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-          "views": 1738,
+          "views": 1841,
           "date": "2026-11-30",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
         },
         {
           "title": "사나가 섹시한 자기소개를 시키자 BTS 제이홉이 꺼낸 한마디ㅋㅋ #방탄소년단 #bts #제이홉 #사나",
-          "views": 1145,
+          "views": 1186,
           "date": "2026-11-30",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=li-wkDjNrdk"
         },
         {
           "title": "제시어가 \"잘생겼다\"일 때 BTS 진에게 생기는 일ㅋㅋ #방탄소년단 #bts #진 #지민",
-          "views": 4462,
+          "views": 4735,
           "date": "2026-11-30",
           "duration": 22,
           "url": "https://www.youtube.com/watch?v=IQM6rChB8l0"
@@ -357,7 +357,7 @@ window.DATA = {
         },
         {
           "title": "전역 3개월 차 제이홉에게 본명을 물으면 생기는 일ㅋㅋ #방탄소년단 #bts #제이홉",
-          "views": 3695,
+          "views": 3682,
           "date": "2026-11-28",
           "duration": 32,
           "url": "https://www.youtube.com/watch?v=ZkN-ah38IvQ"
@@ -384,11 +384,11 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=IycOXeVN7GA"
         }
       ],
-      "analyzed_at": "2026-12-01 02:52",
+      "analyzed_at": "2026-12-01 03:54",
       "subs_delta": 0
     }
   ],
-  "generated_at": "2026-12-01 02:51",
+  "generated_at": "2026-12-01 03:53",
   "videos": [
     {
       "date": "2026-09-29",
@@ -485,21 +485,21 @@ window.DATA = {
       "date": "2026-11-28",
       "channel": "이슈브리핑",
       "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-      "views": 56524,
+      "views": 56730,
       "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
     },
     {
       "date": "2026-11-27",
       "channel": "이슈브리핑",
       "title": "왜 다들 예쁘냐고 따지자 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #제나",
-      "views": 19257,
+      "views": 19268,
       "url": "https://www.youtube.com/watch?v=af2Xzwyh3QE"
     },
     {
       "date": "2026-11-27",
       "channel": "이슈브리핑",
       "title": "리브가 고기 굽다 불이 나자 리센느 원이의 반응ㅋㅋ #리센느 #rescene #원이",
-      "views": 11282,
+      "views": 11272,
       "url": "https://www.youtube.com/watch?v=iH8nRBegfJk"
     },
     {
@@ -527,7 +527,7 @@ window.DATA = {
       "date": "2026-11-30",
       "channel": "이슈브리핑",
       "title": "진실을 말하게 하는 인형을 리센느에게 써 보면 생기는 일ㅋㅋ #리센느 #RESCENE #리마인",
-      "views": 67,
+      "views": 71,
       "url": "https://www.youtube.com/watch?v=cdn57OKSm5A"
     },
     {
@@ -548,7 +548,7 @@ window.DATA = {
       "date": "2026-11-28",
       "channel": "이슈브리핑",
       "title": "메이가 민증 없다고 놀리자 리센느 막내 제나가 한 일#RESCENE #리센느 #kpop #shorts",
-      "views": 1454,
+      "views": 1481,
       "url": "https://www.youtube.com/watch?v=SzQmRuNSxP8"
     },
     {
@@ -566,18 +566,18 @@ window.DATA = {
       "url": "https://www.youtube.com/watch?v=IvXaCB_BEow"
     },
     {
-      "date": "2026-11-24",
-      "channel": "해외반응픽",
-      "title": "정국·지민 화보를 본 RM·슈가 반응ㅋㅋ #방탄소년단 #bts #RM #슈가",
-      "views": 4492,
-      "url": "https://www.youtube.com/watch?v=-Txr2JCaDN0"
-    },
-    {
       "date": "2026-11-30",
       "channel": "해외반응픽",
       "title": "제시어가 \"잘생겼다\"일 때 BTS 진에게 생기는 일ㅋㅋ #방탄소년단 #bts #진 #지민",
-      "views": 4462,
+      "views": 4735,
       "url": "https://www.youtube.com/watch?v=IQM6rChB8l0"
+    },
+    {
+      "date": "2026-11-24",
+      "channel": "해외반응픽",
+      "title": "정국·지민 화보를 본 RM·슈가 반응ㅋㅋ #방탄소년단 #bts #RM #슈가",
+      "views": 4495,
+      "url": "https://www.youtube.com/watch?v=-Txr2JCaDN0"
     },
     {
       "date": "2026-11-24",
@@ -597,14 +597,14 @@ window.DATA = {
       "date": "2026-11-30",
       "channel": "해외반응픽",
       "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-      "views": 1738,
+      "views": 1841,
       "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
     },
     {
       "date": "2026-11-30",
       "channel": "해외반응픽",
       "title": "사나가 섹시한 자기소개를 시키자 BTS 제이홉이 꺼낸 한마디ㅋㅋ #방탄소년단 #bts #제이홉 #사나",
-      "views": 1145,
+      "views": 1186,
       "url": "https://www.youtube.com/watch?v=li-wkDjNrdk"
     },
     {
@@ -625,7 +625,7 @@ window.DATA = {
       "date": "2026-11-28",
       "channel": "해외반응픽",
       "title": "전역 3개월 차 제이홉에게 본명을 물으면 생기는 일ㅋㅋ #방탄소년단 #bts #제이홉",
-      "views": 3695,
+      "views": 3682,
       "url": "https://www.youtube.com/watch?v=ZkN-ah38IvQ"
     },
     {
