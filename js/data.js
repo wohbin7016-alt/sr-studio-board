@@ -6,7 +6,7 @@ window.DATA = {
       "url": "https://youtube.com/@shortsstart26",
       "name": "숏츠시작",
       "channel_id": "UCO6p7TPmjQ1lqC0PjW9F0Ag",
-      "subscribers": null,
+      "subscribers": 42100,
       "sampled": 20,
       "avg_views": 67133,
       "median_views": 9172,
@@ -122,8 +122,8 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=Z_YEkoJ5jO8"
         }
       ],
-      "analyzed_at": "2026-12-03 02:58",
-      "subs_delta": null
+      "analyzed_at": "2026-12-03 04:01",
+      "subs_delta": 0
     },
     {
       "url": "https://youtube.com/channel/UC29M9AGVR19NtIrAHsjx-XA",
@@ -131,36 +131,36 @@ window.DATA = {
       "channel_id": "UC29M9AGVR19NtIrAHsjx-XA",
       "subscribers": 9730,
       "sampled": 20,
-      "avg_views": 8626,
-      "median_views": 3606,
+      "avg_views": 8669,
+      "median_views": 3935,
       "uploads_30d": 20,
-      "views_30d": 172523,
+      "views_30d": 173391,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 62994,
+          "views": 62996,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
         },
         {
           "title": "왜 다들 예쁘냐고 따지자 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #제나",
-          "views": 28854,
+          "views": 28891,
           "date": "2026-11-27",
           "duration": 35,
           "url": "https://www.youtube.com/watch?v=af2Xzwyh3QE"
         },
         {
           "title": "리브가 고기 굽다 불이 나자 리센느 원이의 반응ㅋㅋ #리센느 #rescene #원이",
-          "views": 12479,
+          "views": 12472,
           "date": "2026-11-27",
           "duration": 33,
           "url": "https://www.youtube.com/watch?v=iH8nRBegfJk"
         },
         {
           "title": "카톡 알림음 흉내 내다가, 비밀까지 말해 버린 리센느 제나ㅋㅋ #리센느 #RESCENE #리마인",
-          "views": 10455,
+          "views": 10456,
           "date": "2026-11-27",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=Fly1Ae1Tpq0"
@@ -176,28 +176,28 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 3564,
+          "views": 4126,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
         },
         {
           "title": "처음 액션 연기를 한 리센느 미나미에게 생긴 일ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 1795,
+          "views": 1797,
           "date": "2026-12-02",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=HoIvo_hQa-8"
         },
         {
           "title": "멤버들 주려고 만든 케이크에 리센느 리브가 적은 한마디ㅋㅋ #리센느 #RESCENE #리브",
-          "views": 3649,
+          "views": 3744,
           "date": "2026-12-01",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=_RS8mtXfoCs"
         },
         {
           "title": "8시간 연습이 끝나자 리센느 멤버들 상태ㅋㅋ #리센느 #RESCENE #PULSE",
-          "views": 9377,
+          "views": 9549,
           "date": "2026-12-01",
           "duration": 27,
           "url": "https://www.youtube.com/watch?v=hq-W_C295Eo"
@@ -225,7 +225,7 @@ window.DATA = {
         },
         {
           "title": "나에게 선물 사러 갔다가 리센느 미나미가 고른 것ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 3470,
+          "views": 3473,
           "date": "2026-11-28",
           "duration": 33,
           "url": "https://www.youtube.com/watch?v=OPl8Jhygqss"
@@ -239,13 +239,13 @@ window.DATA = {
         },
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 62994,
+          "views": 62996,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
         }
       ],
-      "analyzed_at": "2026-12-03 02:59",
+      "analyzed_at": "2026-12-03 04:02",
       "subs_delta": 0
     },
     {
@@ -261,7 +261,7 @@ window.DATA = {
       "shorts_ratio": 0,
       "top_videos": [],
       "recent_videos": [],
-      "analyzed_at": "2026-12-03 02:59",
+      "analyzed_at": "2026-12-03 04:02",
       "subs_delta": 0
     },
     {
@@ -270,10 +270,10 @@ window.DATA = {
       "channel_id": "UC-bwcXoKPzMsfEBs1EvO3oA",
       "subscribers": 3690,
       "sampled": 20,
-      "avg_views": 2999,
+      "avg_views": 3002,
       "median_views": 2345,
       "uploads_30d": 20,
-      "views_30d": 59986,
+      "views_30d": 60052,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
@@ -306,7 +306,7 @@ window.DATA = {
         },
         {
           "title": "전역 3개월 차 제이홉에게 본명을 물으면 생기는 일ㅋㅋ #방탄소년단 #bts #제이홉",
-          "views": 3865,
+          "views": 3869,
           "date": "2026-11-28",
           "duration": 32,
           "url": "https://www.youtube.com/watch?v=ZkN-ah38IvQ"
@@ -336,7 +336,7 @@ window.DATA = {
         },
         {
           "title": "쿵쿵따에서 방시혁이 나오자 BTS 멤버들이 이은 단어ㅋㅋ #방탄소년단 #bts #달려라방탄 #쿵쿵따",
-          "views": 1499,
+          "views": 1559,
           "date": "2026-12-01",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=LOAiWWx6uPM"
@@ -384,11 +384,11 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=vI-n82jrOec"
         }
       ],
-      "analyzed_at": "2026-12-03 03:00",
+      "analyzed_at": "2026-12-03 04:02",
       "subs_delta": 0
     }
   ],
-  "generated_at": "2026-12-03 02:58",
+  "generated_at": "2026-12-03 04:01",
   "videos": [
     {
       "date": "2026-09-29",
@@ -485,28 +485,28 @@ window.DATA = {
       "date": "2026-11-28",
       "channel": "이슈브리핑",
       "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-      "views": 62994,
+      "views": 62996,
       "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
     },
     {
       "date": "2026-11-27",
       "channel": "이슈브리핑",
       "title": "왜 다들 예쁘냐고 따지자 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #제나",
-      "views": 28854,
+      "views": 28891,
       "url": "https://www.youtube.com/watch?v=af2Xzwyh3QE"
     },
     {
       "date": "2026-11-27",
       "channel": "이슈브리핑",
       "title": "리브가 고기 굽다 불이 나자 리센느 원이의 반응ㅋㅋ #리센느 #rescene #원이",
-      "views": 12479,
+      "views": 12472,
       "url": "https://www.youtube.com/watch?v=iH8nRBegfJk"
     },
     {
       "date": "2026-11-27",
       "channel": "이슈브리핑",
       "title": "카톡 알림음 흉내 내다가, 비밀까지 말해 버린 리센느 제나ㅋㅋ #리센느 #RESCENE #리마인",
-      "views": 10455,
+      "views": 10456,
       "url": "https://www.youtube.com/watch?v=Fly1Ae1Tpq0"
     },
     {
@@ -520,28 +520,28 @@ window.DATA = {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 3564,
+      "views": 4126,
       "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
     },
     {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "처음 액션 연기를 한 리센느 미나미에게 생긴 일ㅋㅋ #리센느 #RESCENE #미나미",
-      "views": 1795,
+      "views": 1797,
       "url": "https://www.youtube.com/watch?v=HoIvo_hQa-8"
     },
     {
       "date": "2026-12-01",
       "channel": "이슈브리핑",
       "title": "멤버들 주려고 만든 케이크에 리센느 리브가 적은 한마디ㅋㅋ #리센느 #RESCENE #리브",
-      "views": 3649,
+      "views": 3744,
       "url": "https://www.youtube.com/watch?v=_RS8mtXfoCs"
     },
     {
       "date": "2026-12-01",
       "channel": "이슈브리핑",
       "title": "8시간 연습이 끝나자 리센느 멤버들 상태ㅋㅋ #리센느 #RESCENE #PULSE",
-      "views": 9377,
+      "views": 9549,
       "url": "https://www.youtube.com/watch?v=hq-W_C295Eo"
     },
     {
@@ -569,7 +569,7 @@ window.DATA = {
       "date": "2026-11-28",
       "channel": "이슈브리핑",
       "title": "나에게 선물 사러 갔다가 리센느 미나미가 고른 것ㅋㅋ #리센느 #RESCENE #미나미",
-      "views": 3470,
+      "views": 3473,
       "url": "https://www.youtube.com/watch?v=OPl8Jhygqss"
     },
     {
@@ -611,7 +611,7 @@ window.DATA = {
       "date": "2026-11-28",
       "channel": "해외반응픽",
       "title": "전역 3개월 차 제이홉에게 본명을 물으면 생기는 일ㅋㅋ #방탄소년단 #bts #제이홉",
-      "views": 3865,
+      "views": 3869,
       "url": "https://www.youtube.com/watch?v=ZkN-ah38IvQ"
     },
     {
@@ -639,7 +639,7 @@ window.DATA = {
       "date": "2026-12-01",
       "channel": "해외반응픽",
       "title": "쿵쿵따에서 방시혁이 나오자 BTS 멤버들이 이은 단어ㅋㅋ #방탄소년단 #bts #달려라방탄 #쿵쿵따",
-      "views": 1499,
+      "views": 1559,
       "url": "https://www.youtube.com/watch?v=LOAiWWx6uPM"
     },
     {
