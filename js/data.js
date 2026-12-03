@@ -122,31 +122,31 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=Z_YEkoJ5jO8"
         }
       ],
-      "analyzed_at": "2026-12-03 12:23",
+      "analyzed_at": "2026-12-03 13:27",
       "subs_delta": 0
     },
     {
       "url": "https://youtube.com/channel/UC29M9AGVR19NtIrAHsjx-XA",
       "name": "이슈브리핑",
       "channel_id": "UC29M9AGVR19NtIrAHsjx-XA",
-      "subscribers": null,
+      "subscribers": 9730,
       "sampled": 20,
-      "avg_views": 9044,
-      "median_views": 4314,
+      "avg_views": 9100,
+      "median_views": 4356,
       "uploads_30d": 20,
-      "views_30d": 180892,
+      "views_30d": 182003,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 63316,
+          "views": 63330,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
         },
         {
           "title": "왜 다들 예쁘냐고 따지자 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #제나",
-          "views": 29160,
+          "views": 29225,
           "date": "2026-11-27",
           "duration": 35,
           "url": "https://www.youtube.com/watch?v=af2Xzwyh3QE"
@@ -160,7 +160,7 @@ window.DATA = {
         },
         {
           "title": "8시간 연습이 끝나자 리센느 멤버들 상태ㅋㅋ #리센느 #RESCENE #PULSE",
-          "views": 10464,
+          "views": 10584,
           "date": "2026-12-01",
           "duration": 27,
           "url": "https://www.youtube.com/watch?v=hq-W_C295Eo"
@@ -176,7 +176,7 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 9359,
+          "views": 10171,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
@@ -190,21 +190,21 @@ window.DATA = {
         },
         {
           "title": "멤버들 주려고 만든 케이크에 리센느 리브가 적은 한마디ㅋㅋ #리센느 #RESCENE #리브",
-          "views": 4315,
+          "views": 4399,
           "date": "2026-12-01",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=_RS8mtXfoCs"
         },
         {
           "title": "8시간 연습이 끝나자 리센느 멤버들 상태ㅋㅋ #리센느 #RESCENE #PULSE",
-          "views": 10464,
+          "views": 10584,
           "date": "2026-12-01",
           "duration": 27,
           "url": "https://www.youtube.com/watch?v=hq-W_C295Eo"
         },
         {
           "title": "데뷔곡 파트가 다 바뀌자 리센느 멤버별 반응ㅋㅋ #리센느 #rescene #미나미 #원이",
-          "views": 18,
+          "views": 20,
           "date": "2026-11-30",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=VoQnbvIlq4M"
@@ -239,14 +239,14 @@ window.DATA = {
         },
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 63316,
+          "views": 63330,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
         }
       ],
-      "analyzed_at": "2026-12-03 12:24",
-      "subs_delta": null
+      "analyzed_at": "2026-12-03 13:28",
+      "subs_delta": 0
     },
     {
       "url": "https://youtube.com/@viewpoint-q9y",
@@ -261,7 +261,7 @@ window.DATA = {
       "shorts_ratio": 0,
       "top_videos": [],
       "recent_videos": [],
-      "analyzed_at": "2026-12-03 12:24",
+      "analyzed_at": "2026-12-03 13:28",
       "subs_delta": 0
     },
     {
@@ -270,10 +270,10 @@ window.DATA = {
       "channel_id": "UC-bwcXoKPzMsfEBs1EvO3oA",
       "subscribers": 3690,
       "sampled": 20,
-      "avg_views": 3040,
-      "median_views": 2354,
+      "avg_views": 3042,
+      "median_views": 2357,
       "uploads_30d": 20,
-      "views_30d": 60800,
+      "views_30d": 60842,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
@@ -329,7 +329,7 @@ window.DATA = {
         },
         {
           "title": "당근 옷 사진에 해명하라고 하자 BTS 정국의 대답ㅋㅋ #방탄소년단 #bts #정국",
-          "views": 1965,
+          "views": 2001,
           "date": "2026-12-01",
           "duration": 22,
           "url": "https://www.youtube.com/watch?v=C7tR61Rk9j8"
@@ -378,17 +378,17 @@ window.DATA = {
         },
         {
           "title": "크리스 마틴에게 영상 편지 부탁하자 BTS RM이 남긴 말ㅋㅋ #방탄소년단 #bts #RM #피식쇼",
-          "views": 2295,
+          "views": 2301,
           "date": "2026-11-29",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=vI-n82jrOec"
         }
       ],
-      "analyzed_at": "2026-12-03 12:25",
+      "analyzed_at": "2026-12-03 13:28",
       "subs_delta": 0
     }
   ],
-  "generated_at": "2026-12-03 12:23",
+  "generated_at": "2026-12-03 13:27",
   "videos": [
     {
       "date": "2026-09-29",
@@ -485,14 +485,14 @@ window.DATA = {
       "date": "2026-11-28",
       "channel": "이슈브리핑",
       "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-      "views": 63316,
+      "views": 63330,
       "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
     },
     {
       "date": "2026-11-27",
       "channel": "이슈브리핑",
       "title": "왜 다들 예쁘냐고 따지자 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #제나",
-      "views": 29160,
+      "views": 29225,
       "url": "https://www.youtube.com/watch?v=af2Xzwyh3QE"
     },
     {
@@ -506,7 +506,7 @@ window.DATA = {
       "date": "2026-12-01",
       "channel": "이슈브리핑",
       "title": "8시간 연습이 끝나자 리센느 멤버들 상태ㅋㅋ #리센느 #RESCENE #PULSE",
-      "views": 10464,
+      "views": 10584,
       "url": "https://www.youtube.com/watch?v=hq-W_C295Eo"
     },
     {
@@ -520,7 +520,7 @@ window.DATA = {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 9359,
+      "views": 10171,
       "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
     },
     {
@@ -534,14 +534,14 @@ window.DATA = {
       "date": "2026-12-01",
       "channel": "이슈브리핑",
       "title": "멤버들 주려고 만든 케이크에 리센느 리브가 적은 한마디ㅋㅋ #리센느 #RESCENE #리브",
-      "views": 4315,
+      "views": 4399,
       "url": "https://www.youtube.com/watch?v=_RS8mtXfoCs"
     },
     {
       "date": "2026-11-30",
       "channel": "이슈브리핑",
       "title": "데뷔곡 파트가 다 바뀌자 리센느 멤버별 반응ㅋㅋ #리센느 #rescene #미나미 #원이",
-      "views": 18,
+      "views": 20,
       "url": "https://www.youtube.com/watch?v=VoQnbvIlq4M"
     },
     {
@@ -625,7 +625,7 @@ window.DATA = {
       "date": "2026-12-01",
       "channel": "해외반응픽",
       "title": "당근 옷 사진에 해명하라고 하자 BTS 정국의 대답ㅋㅋ #방탄소년단 #bts #정국",
-      "views": 1965,
+      "views": 2001,
       "url": "https://www.youtube.com/watch?v=C7tR61Rk9j8"
     },
     {
@@ -653,7 +653,7 @@ window.DATA = {
       "date": "2026-11-29",
       "channel": "해외반응픽",
       "title": "크리스 마틴에게 영상 편지 부탁하자 BTS RM이 남긴 말ㅋㅋ #방탄소년단 #bts #RM #피식쇼",
-      "views": 2295,
+      "views": 2301,
       "url": "https://www.youtube.com/watch?v=vI-n82jrOec"
     }
   ],
