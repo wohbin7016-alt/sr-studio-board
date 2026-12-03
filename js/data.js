@@ -6,7 +6,7 @@ window.DATA = {
       "url": "https://youtube.com/@shortsstart26",
       "name": "숏츠시작",
       "channel_id": "UCO6p7TPmjQ1lqC0PjW9F0Ag",
-      "subscribers": 42100,
+      "subscribers": null,
       "sampled": 20,
       "avg_views": 67133,
       "median_views": 9172,
@@ -16,7 +16,7 @@ window.DATA = {
       "top_videos": [
         {
           "title": "오디션 1등들만 모았더니, 1등 중의 1등은 반전이었다",
-          "views": 1105706,
+          "views": 1105711,
           "date": "2026-09-29",
           "duration": 93,
           "url": "https://www.youtube.com/watch?v=qEaA7Bxu2pA"
@@ -53,7 +53,7 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "오디션 1등들만 모았더니, 1등 중의 1등은 반전이었다",
-          "views": 1105706,
+          "views": 1105711,
           "date": "2026-09-29",
           "duration": 93,
           "url": "https://www.youtube.com/watch?v=qEaA7Bxu2pA"
@@ -122,8 +122,8 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=Z_YEkoJ5jO8"
         }
       ],
-      "analyzed_at": "2026-12-03 08:11",
-      "subs_delta": 0
+      "analyzed_at": "2026-12-03 09:15",
+      "subs_delta": null
     },
     {
       "url": "https://youtube.com/channel/UC29M9AGVR19NtIrAHsjx-XA",
@@ -131,22 +131,22 @@ window.DATA = {
       "channel_id": "UC29M9AGVR19NtIrAHsjx-XA",
       "subscribers": 9730,
       "sampled": 20,
-      "avg_views": 8790,
-      "median_views": 4230,
+      "avg_views": 8847,
+      "median_views": 4246,
       "uploads_30d": 20,
-      "views_30d": 175812,
+      "views_30d": 176946,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 63038,
+          "views": 63083,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
         },
         {
           "title": "왜 다들 예쁘냐고 따지자 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #제나",
-          "views": 29034,
+          "views": 29137,
           "date": "2026-11-27",
           "duration": 35,
           "url": "https://www.youtube.com/watch?v=af2Xzwyh3QE"
@@ -167,7 +167,7 @@ window.DATA = {
         },
         {
           "title": "8시간 연습이 끝나자 리센느 멤버들 상태ㅋㅋ #리센느 #RESCENE #PULSE",
-          "views": 9879,
+          "views": 10092,
           "date": "2026-12-01",
           "duration": 27,
           "url": "https://www.youtube.com/watch?v=hq-W_C295Eo"
@@ -176,28 +176,28 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 5535,
+          "views": 6242,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
         },
         {
           "title": "처음 액션 연기를 한 리센느 미나미에게 생긴 일ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 1878,
+          "views": 1913,
           "date": "2026-12-02",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=HoIvo_hQa-8"
         },
         {
           "title": "멤버들 주려고 만든 케이크에 리센느 리브가 적은 한마디ㅋㅋ #리센느 #RESCENE #리브",
-          "views": 4148,
+          "views": 4180,
           "date": "2026-12-01",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=_RS8mtXfoCs"
         },
         {
           "title": "8시간 연습이 끝나자 리센느 멤버들 상태ㅋㅋ #리센느 #RESCENE #PULSE",
-          "views": 9879,
+          "views": 10092,
           "date": "2026-12-01",
           "duration": 27,
           "url": "https://www.youtube.com/watch?v=hq-W_C295Eo"
@@ -225,7 +225,7 @@ window.DATA = {
         },
         {
           "title": "나에게 선물 사러 갔다가 리센느 미나미가 고른 것ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 3473,
+          "views": 3472,
           "date": "2026-11-28",
           "duration": 33,
           "url": "https://www.youtube.com/watch?v=OPl8Jhygqss"
@@ -239,13 +239,13 @@ window.DATA = {
         },
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 63038,
+          "views": 63083,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
         }
       ],
-      "analyzed_at": "2026-12-03 08:12",
+      "analyzed_at": "2026-12-03 09:16",
       "subs_delta": 0
     },
     {
@@ -261,7 +261,7 @@ window.DATA = {
       "shorts_ratio": 0,
       "top_videos": [],
       "recent_videos": [],
-      "analyzed_at": "2026-12-03 08:12",
+      "analyzed_at": "2026-12-03 09:16",
       "subs_delta": 0
     },
     {
@@ -270,10 +270,10 @@ window.DATA = {
       "channel_id": "UC-bwcXoKPzMsfEBs1EvO3oA",
       "subscribers": 3690,
       "sampled": 20,
-      "avg_views": 3022,
-      "median_views": 2350,
+      "avg_views": 3021,
+      "median_views": 2354,
       "uploads_30d": 20,
-      "views_30d": 60447,
+      "views_30d": 60436,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
@@ -285,21 +285,21 @@ window.DATA = {
         },
         {
           "title": "제시어가 \"잘생겼다\"일 때 BTS 진에게 생기는 일ㅋㅋ #방탄소년단 #bts #진 #지민",
-          "views": 8690,
+          "views": 8649,
           "date": "2026-11-30",
           "duration": 22,
           "url": "https://www.youtube.com/watch?v=IQM6rChB8l0"
         },
         {
           "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-          "views": 5136,
+          "views": 5140,
           "date": "2026-11-30",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
         },
         {
           "title": "진행 맡은 뷔가 말문이 막히자 BTS 진이 대신 한 설명ㅋㅋ #방탄소년단 #bts #뷔 #진",
-          "views": 4498,
+          "views": 4505,
           "date": "2026-11-29",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=jp9EojYMm3E"
@@ -329,7 +329,7 @@ window.DATA = {
         },
         {
           "title": "당근 옷 사진에 해명하라고 하자 BTS 정국의 대답ㅋㅋ #방탄소년단 #bts #정국",
-          "views": 1955,
+          "views": 1965,
           "date": "2026-12-01",
           "duration": 22,
           "url": "https://www.youtube.com/watch?v=C7tR61Rk9j8"
@@ -343,21 +343,21 @@ window.DATA = {
         },
         {
           "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-          "views": 5136,
+          "views": 5140,
           "date": "2026-11-30",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
         },
         {
           "title": "사나가 섹시한 자기소개를 시키자 BTS 제이홉이 꺼낸 한마디ㅋㅋ #방탄소년단 #bts #제이홉 #사나",
-          "views": 1356,
+          "views": 1357,
           "date": "2026-11-30",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=li-wkDjNrdk"
         },
         {
           "title": "제시어가 \"잘생겼다\"일 때 BTS 진에게 생기는 일ㅋㅋ #방탄소년단 #bts #진 #지민",
-          "views": 8690,
+          "views": 8649,
           "date": "2026-11-30",
           "duration": 22,
           "url": "https://www.youtube.com/watch?v=IQM6rChB8l0"
@@ -371,30 +371,30 @@ window.DATA = {
         },
         {
           "title": "진행 맡은 뷔가 말문이 막히자 BTS 진이 대신 한 설명ㅋㅋ #방탄소년단 #bts #뷔 #진",
-          "views": 4498,
+          "views": 4505,
           "date": "2026-11-29",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=jp9EojYMm3E"
         },
         {
           "title": "크리스 마틴에게 영상 편지 부탁하자 BTS RM이 남긴 말ㅋㅋ #방탄소년단 #bts #RM #피식쇼",
-          "views": 2287,
+          "views": 2295,
           "date": "2026-11-29",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=vI-n82jrOec"
         }
       ],
-      "analyzed_at": "2026-12-03 08:13",
+      "analyzed_at": "2026-12-03 09:17",
       "subs_delta": 0
     }
   ],
-  "generated_at": "2026-12-03 08:11",
+  "generated_at": "2026-12-03 09:15",
   "videos": [
     {
       "date": "2026-09-29",
       "channel": "숏츠시작",
       "title": "오디션 1등들만 모았더니, 1등 중의 1등은 반전이었다",
-      "views": 1105706,
+      "views": 1105711,
       "url": "https://www.youtube.com/watch?v=qEaA7Bxu2pA"
     },
     {
@@ -485,14 +485,14 @@ window.DATA = {
       "date": "2026-11-28",
       "channel": "이슈브리핑",
       "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-      "views": 63038,
+      "views": 63083,
       "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
     },
     {
       "date": "2026-11-27",
       "channel": "이슈브리핑",
       "title": "왜 다들 예쁘냐고 따지자 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #제나",
-      "views": 29034,
+      "views": 29137,
       "url": "https://www.youtube.com/watch?v=af2Xzwyh3QE"
     },
     {
@@ -513,28 +513,28 @@ window.DATA = {
       "date": "2026-12-01",
       "channel": "이슈브리핑",
       "title": "8시간 연습이 끝나자 리센느 멤버들 상태ㅋㅋ #리센느 #RESCENE #PULSE",
-      "views": 9879,
+      "views": 10092,
       "url": "https://www.youtube.com/watch?v=hq-W_C295Eo"
     },
     {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 5535,
+      "views": 6242,
       "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
     },
     {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "처음 액션 연기를 한 리센느 미나미에게 생긴 일ㅋㅋ #리센느 #RESCENE #미나미",
-      "views": 1878,
+      "views": 1913,
       "url": "https://www.youtube.com/watch?v=HoIvo_hQa-8"
     },
     {
       "date": "2026-12-01",
       "channel": "이슈브리핑",
       "title": "멤버들 주려고 만든 케이크에 리센느 리브가 적은 한마디ㅋㅋ #리센느 #RESCENE #리브",
-      "views": 4148,
+      "views": 4180,
       "url": "https://www.youtube.com/watch?v=_RS8mtXfoCs"
     },
     {
@@ -562,7 +562,7 @@ window.DATA = {
       "date": "2026-11-28",
       "channel": "이슈브리핑",
       "title": "나에게 선물 사러 갔다가 리센느 미나미가 고른 것ㅋㅋ #리센느 #RESCENE #미나미",
-      "views": 3473,
+      "views": 3472,
       "url": "https://www.youtube.com/watch?v=OPl8Jhygqss"
     },
     {
@@ -583,21 +583,21 @@ window.DATA = {
       "date": "2026-11-30",
       "channel": "해외반응픽",
       "title": "제시어가 \"잘생겼다\"일 때 BTS 진에게 생기는 일ㅋㅋ #방탄소년단 #bts #진 #지민",
-      "views": 8690,
+      "views": 8649,
       "url": "https://www.youtube.com/watch?v=IQM6rChB8l0"
     },
     {
       "date": "2026-11-30",
       "channel": "해외반응픽",
       "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-      "views": 5136,
+      "views": 5140,
       "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
     },
     {
       "date": "2026-11-29",
       "channel": "해외반응픽",
       "title": "진행 맡은 뷔가 말문이 막히자 BTS 진이 대신 한 설명ㅋㅋ #방탄소년단 #bts #뷔 #진",
-      "views": 4498,
+      "views": 4505,
       "url": "https://www.youtube.com/watch?v=jp9EojYMm3E"
     },
     {
@@ -625,7 +625,7 @@ window.DATA = {
       "date": "2026-12-01",
       "channel": "해외반응픽",
       "title": "당근 옷 사진에 해명하라고 하자 BTS 정국의 대답ㅋㅋ #방탄소년단 #bts #정국",
-      "views": 1955,
+      "views": 1965,
       "url": "https://www.youtube.com/watch?v=C7tR61Rk9j8"
     },
     {
@@ -639,7 +639,7 @@ window.DATA = {
       "date": "2026-11-30",
       "channel": "해외반응픽",
       "title": "사나가 섹시한 자기소개를 시키자 BTS 제이홉이 꺼낸 한마디ㅋㅋ #방탄소년단 #bts #제이홉 #사나",
-      "views": 1356,
+      "views": 1357,
       "url": "https://www.youtube.com/watch?v=li-wkDjNrdk"
     },
     {
@@ -653,7 +653,7 @@ window.DATA = {
       "date": "2026-11-29",
       "channel": "해외반응픽",
       "title": "크리스 마틴에게 영상 편지 부탁하자 BTS RM이 남긴 말ㅋㅋ #방탄소년단 #bts #RM #피식쇼",
-      "views": 2287,
+      "views": 2295,
       "url": "https://www.youtube.com/watch?v=vI-n82jrOec"
     }
   ],
