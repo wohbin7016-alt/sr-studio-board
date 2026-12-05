@@ -30,7 +30,7 @@ window.DATA = {
         },
         {
           "title": "알고보니 태권도 유단자였던 반전 스타 TOP7 (1위는 국가대표 출신)",
-          "views": 21265,
+          "views": 21266,
           "date": "2026-09-15",
           "duration": 84,
           "url": "https://www.youtube.com/watch?v=q-TLesWMUW4"
@@ -122,7 +122,7 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=Z_YEkoJ5jO8"
         }
       ],
-      "analyzed_at": "2026-12-06 00:10",
+      "analyzed_at": "2026-12-06 01:12",
       "subs_delta": 0
     },
     {
@@ -131,36 +131,36 @@ window.DATA = {
       "channel_id": "UC29M9AGVR19NtIrAHsjx-XA",
       "subscribers": null,
       "sampled": 20,
-      "avg_views": 13241,
-      "median_views": 2294,
+      "avg_views": 13282,
+      "median_views": 2301,
       "uploads_30d": 20,
-      "views_30d": 264830,
+      "views_30d": 265640,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 105371,
+          "views": 105749,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
         },
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 66156,
+          "views": 66250,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
         },
         {
           "title": "왜 다들 예쁘냐고 따지자 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #제나",
-          "views": 31060,
+          "views": 31090,
           "date": "2026-11-27",
           "duration": 35,
           "url": "https://www.youtube.com/watch?v=af2Xzwyh3QE"
         },
         {
           "title": "리브가 고기 굽다 불이 나자 리센느 원이의 반응ㅋㅋ #리센느 #rescene #원이",
-          "views": 12613,
+          "views": 12614,
           "date": "2026-11-27",
           "duration": 33,
           "url": "https://www.youtube.com/watch?v=iH8nRBegfJk"
@@ -176,7 +176,7 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 1379,
+          "views": 1621,
           "date": "2026-12-05",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
@@ -197,21 +197,21 @@ window.DATA = {
         },
         {
           "title": "무서운 거 타러 간다더니 리센느 제나가 고른 놀이기구ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 4512,
+          "views": 4563,
           "date": "2026-12-03",
           "duration": 25,
           "url": "https://www.youtube.com/watch?v=T-fvhTAUicM"
         },
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 105371,
+          "views": 105749,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
         },
         {
           "title": "처음 액션 연기를 한 리센느 미나미에게 생긴 일ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 2151,
+          "views": 2165,
           "date": "2026-12-02",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=HoIvo_hQa-8"
@@ -245,14 +245,14 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=cdn57OKSm5A"
         }
       ],
-      "analyzed_at": "2026-12-06 00:11",
+      "analyzed_at": "2026-12-06 01:13",
       "subs_delta": null
     },
     {
       "url": "https://youtube.com/@viewpoint-q9y",
       "name": "뷰포인트",
       "channel_id": "UCsjUVH-tiKr3JkffJNa3SDA",
-      "subscribers": null,
+      "subscribers": 3430,
       "sampled": 0,
       "avg_views": 0,
       "median_views": 0,
@@ -261,8 +261,8 @@ window.DATA = {
       "shorts_ratio": 0,
       "top_videos": [],
       "recent_videos": [],
-      "analyzed_at": "2026-12-06 00:11",
-      "subs_delta": null
+      "analyzed_at": "2026-12-06 01:13",
+      "subs_delta": 0
     },
     {
       "url": "https://www.youtube.com/@해외반응픽",
@@ -270,15 +270,15 @@ window.DATA = {
       "channel_id": "UC-bwcXoKPzMsfEBs1EvO3oA",
       "subscribers": 3690,
       "sampled": 20,
-      "avg_views": 3053,
+      "avg_views": 3054,
       "median_views": 2362,
       "uploads_30d": 20,
-      "views_30d": 61076,
+      "views_30d": 61083,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "촬영 중에 갑자기 나타난 뷔를 본 정국·슈가 반응ㅋㅋ #방탄소년단 #bts #뷔 #정국",
-          "views": 10406,
+          "views": 10408,
           "date": "2026-11-26",
           "duration": 42,
           "url": "https://www.youtube.com/watch?v=IvXaCB_BEow"
@@ -292,7 +292,7 @@ window.DATA = {
         },
         {
           "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-          "views": 5423,
+          "views": 5424,
           "date": "2026-11-30",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
@@ -315,7 +315,7 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "BTS 진이 만든 로고 멘보샤 뒤집으면 생기는 일ㅋㅋ #방탄소년단 #bts #진",
-          "views": 67,
+          "views": 68,
           "date": "2026-12-03",
           "duration": 27,
           "url": "https://www.youtube.com/watch?v=gXtkFzcMuIk"
@@ -350,7 +350,7 @@ window.DATA = {
         },
         {
           "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-          "views": 5423,
+          "views": 5424,
           "date": "2026-11-30",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
@@ -384,11 +384,11 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=jp9EojYMm3E"
         }
       ],
-      "analyzed_at": "2026-12-06 00:11",
+      "analyzed_at": "2026-12-06 01:14",
       "subs_delta": 0
     }
   ],
-  "generated_at": "2026-12-06 00:10",
+  "generated_at": "2026-12-06 01:12",
   "videos": [
     {
       "date": "2026-09-29",
@@ -408,7 +408,7 @@ window.DATA = {
       "date": "2026-09-15",
       "channel": "숏츠시작",
       "title": "알고보니 태권도 유단자였던 반전 스타 TOP7 (1위는 국가대표 출신)",
-      "views": 21265,
+      "views": 21266,
       "url": "https://www.youtube.com/watch?v=q-TLesWMUW4"
     },
     {
@@ -485,28 +485,28 @@ window.DATA = {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 105371,
+      "views": 105749,
       "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
     },
     {
       "date": "2026-11-28",
       "channel": "이슈브리핑",
       "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-      "views": 66156,
+      "views": 66250,
       "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
     },
     {
       "date": "2026-11-27",
       "channel": "이슈브리핑",
       "title": "왜 다들 예쁘냐고 따지자 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #제나",
-      "views": 31060,
+      "views": 31090,
       "url": "https://www.youtube.com/watch?v=af2Xzwyh3QE"
     },
     {
       "date": "2026-11-27",
       "channel": "이슈브리핑",
       "title": "리브가 고기 굽다 불이 나자 리센느 원이의 반응ㅋㅋ #리센느 #rescene #원이",
-      "views": 12613,
+      "views": 12614,
       "url": "https://www.youtube.com/watch?v=iH8nRBegfJk"
     },
     {
@@ -520,7 +520,7 @@ window.DATA = {
       "date": "2026-12-05",
       "channel": "이슈브리핑",
       "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 1379,
+      "views": 1621,
       "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
     },
     {
@@ -541,14 +541,14 @@ window.DATA = {
       "date": "2026-12-03",
       "channel": "이슈브리핑",
       "title": "무서운 거 타러 간다더니 리센느 제나가 고른 놀이기구ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 4512,
+      "views": 4563,
       "url": "https://www.youtube.com/watch?v=T-fvhTAUicM"
     },
     {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "처음 액션 연기를 한 리센느 미나미에게 생긴 일ㅋㅋ #리센느 #RESCENE #미나미",
-      "views": 2151,
+      "views": 2165,
       "url": "https://www.youtube.com/watch?v=HoIvo_hQa-8"
     },
     {
@@ -576,7 +576,7 @@ window.DATA = {
       "date": "2026-11-26",
       "channel": "해외반응픽",
       "title": "촬영 중에 갑자기 나타난 뷔를 본 정국·슈가 반응ㅋㅋ #방탄소년단 #bts #뷔 #정국",
-      "views": 10406,
+      "views": 10408,
       "url": "https://www.youtube.com/watch?v=IvXaCB_BEow"
     },
     {
@@ -590,7 +590,7 @@ window.DATA = {
       "date": "2026-11-30",
       "channel": "해외반응픽",
       "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-      "views": 5423,
+      "views": 5424,
       "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
     },
     {
@@ -611,7 +611,7 @@ window.DATA = {
       "date": "2026-12-03",
       "channel": "해외반응픽",
       "title": "BTS 진이 만든 로고 멘보샤 뒤집으면 생기는 일ㅋㅋ #방탄소년단 #bts #진",
-      "views": 67,
+      "views": 68,
       "url": "https://www.youtube.com/watch?v=gXtkFzcMuIk"
     },
     {
