@@ -6,7 +6,7 @@ window.DATA = {
       "url": "https://youtube.com/@shortsstart26",
       "name": "숏츠시작",
       "channel_id": "UCO6p7TPmjQ1lqC0PjW9F0Ag",
-      "subscribers": 42100,
+      "subscribers": null,
       "sampled": 20,
       "avg_views": 67135,
       "median_views": 9174,
@@ -122,8 +122,8 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=Z_YEkoJ5jO8"
         }
       ],
-      "analyzed_at": "2026-12-06 01:12",
-      "subs_delta": 0
+      "analyzed_at": "2026-12-06 02:15",
+      "subs_delta": null
     },
     {
       "url": "https://youtube.com/channel/UC29M9AGVR19NtIrAHsjx-XA",
@@ -131,15 +131,15 @@ window.DATA = {
       "channel_id": "UC29M9AGVR19NtIrAHsjx-XA",
       "subscribers": null,
       "sampled": 20,
-      "avg_views": 13282,
+      "avg_views": 13323,
       "median_views": 2301,
       "uploads_30d": 20,
-      "views_30d": 265640,
+      "views_30d": 266465,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 105749,
+          "views": 106247,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
@@ -176,7 +176,7 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 1621,
+          "views": 1948,
           "date": "2026-12-05",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
@@ -204,7 +204,7 @@ window.DATA = {
         },
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 105749,
+          "views": 106247,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
@@ -245,14 +245,14 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=cdn57OKSm5A"
         }
       ],
-      "analyzed_at": "2026-12-06 01:13",
+      "analyzed_at": "2026-12-06 02:16",
       "subs_delta": null
     },
     {
       "url": "https://youtube.com/@viewpoint-q9y",
       "name": "뷰포인트",
       "channel_id": "UCsjUVH-tiKr3JkffJNa3SDA",
-      "subscribers": 3430,
+      "subscribers": null,
       "sampled": 0,
       "avg_views": 0,
       "median_views": 0,
@@ -261,8 +261,8 @@ window.DATA = {
       "shorts_ratio": 0,
       "top_videos": [],
       "recent_videos": [],
-      "analyzed_at": "2026-12-06 01:13",
-      "subs_delta": 0
+      "analyzed_at": "2026-12-06 02:16",
+      "subs_delta": null
     },
     {
       "url": "https://www.youtube.com/@해외반응픽",
@@ -273,7 +273,7 @@ window.DATA = {
       "avg_views": 3054,
       "median_views": 2362,
       "uploads_30d": 20,
-      "views_30d": 61083,
+      "views_30d": 61080,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
@@ -292,7 +292,7 @@ window.DATA = {
         },
         {
           "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-          "views": 5424,
+          "views": 5426,
           "date": "2026-11-30",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
@@ -306,7 +306,7 @@ window.DATA = {
         },
         {
           "title": "전역 3개월 차 제이홉에게 본명을 물으면 생기는 일ㅋㅋ #방탄소년단 #bts #제이홉",
-          "views": 3935,
+          "views": 3934,
           "date": "2026-11-28",
           "duration": 32,
           "url": "https://www.youtube.com/watch?v=ZkN-ah38IvQ"
@@ -315,7 +315,7 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "BTS 진이 만든 로고 멘보샤 뒤집으면 생기는 일ㅋㅋ #방탄소년단 #bts #진",
-          "views": 68,
+          "views": 67,
           "date": "2026-12-03",
           "duration": 27,
           "url": "https://www.youtube.com/watch?v=gXtkFzcMuIk"
@@ -350,7 +350,7 @@ window.DATA = {
         },
         {
           "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-          "views": 5424,
+          "views": 5426,
           "date": "2026-11-30",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
@@ -384,11 +384,11 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=jp9EojYMm3E"
         }
       ],
-      "analyzed_at": "2026-12-06 01:14",
+      "analyzed_at": "2026-12-06 02:16",
       "subs_delta": 0
     }
   ],
-  "generated_at": "2026-12-06 01:12",
+  "generated_at": "2026-12-06 02:15",
   "videos": [
     {
       "date": "2026-09-29",
@@ -485,7 +485,7 @@ window.DATA = {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 105749,
+      "views": 106247,
       "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
     },
     {
@@ -520,7 +520,7 @@ window.DATA = {
       "date": "2026-12-05",
       "channel": "이슈브리핑",
       "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 1621,
+      "views": 1948,
       "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
     },
     {
@@ -590,7 +590,7 @@ window.DATA = {
       "date": "2026-11-30",
       "channel": "해외반응픽",
       "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-      "views": 5424,
+      "views": 5426,
       "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
     },
     {
@@ -604,14 +604,14 @@ window.DATA = {
       "date": "2026-11-28",
       "channel": "해외반응픽",
       "title": "전역 3개월 차 제이홉에게 본명을 물으면 생기는 일ㅋㅋ #방탄소년단 #bts #제이홉",
-      "views": 3935,
+      "views": 3934,
       "url": "https://www.youtube.com/watch?v=ZkN-ah38IvQ"
     },
     {
       "date": "2026-12-03",
       "channel": "해외반응픽",
       "title": "BTS 진이 만든 로고 멘보샤 뒤집으면 생기는 일ㅋㅋ #방탄소년단 #bts #진",
-      "views": 68,
+      "views": 67,
       "url": "https://www.youtube.com/watch?v=gXtkFzcMuIk"
     },
     {
