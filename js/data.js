@@ -122,7 +122,7 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=Z_YEkoJ5jO8"
         }
       ],
-      "analyzed_at": "2026-12-06 12:42",
+      "analyzed_at": "2026-12-06 13:44",
       "subs_delta": 0
     },
     {
@@ -131,22 +131,22 @@ window.DATA = {
       "channel_id": "UC29M9AGVR19NtIrAHsjx-XA",
       "subscribers": 9750,
       "sampled": 20,
-      "avg_views": 14524,
+      "avg_views": 14634,
       "median_views": 2839,
       "uploads_30d": 20,
-      "views_30d": 290495,
+      "views_30d": 292685,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 110593,
+          "views": 111063,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
         },
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 66537,
+          "views": 66620,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
@@ -160,7 +160,7 @@ window.DATA = {
         },
         {
           "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 22574,
+          "views": 23828,
           "date": "2026-12-05",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
@@ -176,14 +176,14 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "뮤비 찍는 내내 서로 주인공인 줄 알았던 리센느ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 438,
+          "views": 779,
           "date": "2026-12-06",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=prhEG9gqWVo"
         },
         {
           "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 22574,
+          "views": 23828,
           "date": "2026-12-05",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
@@ -204,14 +204,14 @@ window.DATA = {
         },
         {
           "title": "무서운 거 타러 간다더니 리센느 제나가 고른 놀이기구ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 5002,
+          "views": 5044,
           "date": "2026-12-03",
           "duration": 25,
           "url": "https://www.youtube.com/watch?v=T-fvhTAUicM"
         },
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 110593,
+          "views": 111063,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
@@ -245,7 +245,7 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=VoQnbvIlq4M"
         }
       ],
-      "analyzed_at": "2026-12-06 12:42",
+      "analyzed_at": "2026-12-06 13:45",
       "subs_delta": 0
     },
     {
@@ -261,19 +261,19 @@ window.DATA = {
       "shorts_ratio": 0,
       "top_videos": [],
       "recent_videos": [],
-      "analyzed_at": "2026-12-06 12:42",
+      "analyzed_at": "2026-12-06 13:45",
       "subs_delta": null
     },
     {
       "url": "https://www.youtube.com/@해외반응픽",
       "name": "해외반응픽",
       "channel_id": "UC-bwcXoKPzMsfEBs1EvO3oA",
-      "subscribers": 3690,
+      "subscribers": null,
       "sampled": 20,
-      "avg_views": 3065,
+      "avg_views": 3066,
       "median_views": 2363,
       "uploads_30d": 20,
-      "views_30d": 61306,
+      "views_30d": 61320,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
@@ -292,7 +292,7 @@ window.DATA = {
         },
         {
           "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-          "views": 5449,
+          "views": 5463,
           "date": "2026-11-30",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
@@ -350,7 +350,7 @@ window.DATA = {
         },
         {
           "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-          "views": 5449,
+          "views": 5463,
           "date": "2026-11-30",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
@@ -384,11 +384,11 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=jp9EojYMm3E"
         }
       ],
-      "analyzed_at": "2026-12-06 12:43",
-      "subs_delta": 0
+      "analyzed_at": "2026-12-06 13:45",
+      "subs_delta": null
     }
   ],
-  "generated_at": "2026-12-06 12:42",
+  "generated_at": "2026-12-06 13:44",
   "videos": [
     {
       "date": "2026-09-29",
@@ -485,14 +485,14 @@ window.DATA = {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 110593,
+      "views": 111063,
       "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
     },
     {
       "date": "2026-11-28",
       "channel": "이슈브리핑",
       "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-      "views": 66537,
+      "views": 66620,
       "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
     },
     {
@@ -506,7 +506,7 @@ window.DATA = {
       "date": "2026-12-05",
       "channel": "이슈브리핑",
       "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 22574,
+      "views": 23828,
       "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
     },
     {
@@ -520,7 +520,7 @@ window.DATA = {
       "date": "2026-12-06",
       "channel": "이슈브리핑",
       "title": "뮤비 찍는 내내 서로 주인공인 줄 알았던 리센느ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 438,
+      "views": 779,
       "url": "https://www.youtube.com/watch?v=prhEG9gqWVo"
     },
     {
@@ -541,7 +541,7 @@ window.DATA = {
       "date": "2026-12-03",
       "channel": "이슈브리핑",
       "title": "무서운 거 타러 간다더니 리센느 제나가 고른 놀이기구ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 5002,
+      "views": 5044,
       "url": "https://www.youtube.com/watch?v=T-fvhTAUicM"
     },
     {
@@ -590,7 +590,7 @@ window.DATA = {
       "date": "2026-11-30",
       "channel": "해외반응픽",
       "title": "RM이 부먹이냐고 묻자 BTS 지민이 내린 결론ㅋㅋ #방탄소년단 #bts #지민 #RM",
-      "views": 5449,
+      "views": 5463,
       "url": "https://www.youtube.com/watch?v=phQygtgHQUw"
     },
     {
