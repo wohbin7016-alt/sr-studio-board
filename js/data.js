@@ -67,7 +67,7 @@ window.DATA = {
         },
         {
           "title": "홀로 자란 소년이 톱모델 배정남이 되기까지, 20년 만에 찾은 할머니",
-          "views": 10215,
+          "views": 10216,
           "date": "2026-09-22",
           "duration": 54,
           "url": "https://www.youtube.com/watch?v=wjkIvwsKtHE"
@@ -122,7 +122,7 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=Z_YEkoJ5jO8"
         }
       ],
-      "analyzed_at": "2026-12-07 06:25",
+      "analyzed_at": "2026-12-07 07:27",
       "subs_delta": 0
     },
     {
@@ -131,15 +131,15 @@ window.DATA = {
       "channel_id": "UC29M9AGVR19NtIrAHsjx-XA",
       "subscribers": 9750,
       "sampled": 20,
-      "avg_views": 17178,
-      "median_views": 6316,
+      "avg_views": 17257,
+      "median_views": 6330,
       "uploads_30d": 20,
-      "views_30d": 343564,
+      "views_30d": 345151,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 119441,
+          "views": 119671,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
@@ -153,7 +153,7 @@ window.DATA = {
         },
         {
           "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 36861,
+          "views": 37155,
           "date": "2026-12-05",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
@@ -167,7 +167,7 @@ window.DATA = {
         },
         {
           "title": "뮤비 찍는 내내 서로 주인공인 줄 알았던 리센느ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 22413,
+          "views": 22845,
           "date": "2026-12-06",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=prhEG9gqWVo"
@@ -176,21 +176,21 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "냉면 국물을 식초로 바꾼다는 리센느 미나미의 입맛ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 8072,
+          "views": 8671,
           "date": "2026-12-06",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=UFtEtU1hT14"
         },
         {
           "title": "뮤비 찍는 내내 서로 주인공인 줄 알았던 리센느ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 22413,
+          "views": 22845,
           "date": "2026-12-06",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=prhEG9gqWVo"
         },
         {
           "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 36861,
+          "views": 37155,
           "date": "2026-12-05",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
@@ -204,21 +204,21 @@ window.DATA = {
         },
         {
           "title": "녹음 중 진성이 안 나오자 리센느 원이가 받은 특훈ㅋㅋ #리센느 #RESCENE #원이",
-          "views": 722,
+          "views": 724,
           "date": "2026-12-03",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=asFPDXF0JPQ"
         },
         {
           "title": "무서운 거 타러 간다더니 리센느 제나가 고른 놀이기구ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 5600,
+          "views": 5624,
           "date": "2026-12-03",
           "duration": 25,
           "url": "https://www.youtube.com/watch?v=T-fvhTAUicM"
         },
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 119441,
+          "views": 119671,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
@@ -232,7 +232,7 @@ window.DATA = {
         },
         {
           "title": "멤버들 주려고 만든 케이크에 리센느 리브가 적은 한마디ㅋㅋ #리센느 #RESCENE #리브",
-          "views": 7032,
+          "views": 7037,
           "date": "2026-12-01",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=_RS8mtXfoCs"
@@ -245,7 +245,7 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=hq-W_C295Eo"
         }
       ],
-      "analyzed_at": "2026-12-07 06:25",
+      "analyzed_at": "2026-12-07 07:27",
       "subs_delta": 0
     },
     {
@@ -261,7 +261,7 @@ window.DATA = {
       "shorts_ratio": 0,
       "top_videos": [],
       "recent_videos": [],
-      "analyzed_at": "2026-12-07 06:25",
+      "analyzed_at": "2026-12-07 07:27",
       "subs_delta": null
     },
     {
@@ -273,7 +273,7 @@ window.DATA = {
       "avg_views": 3072,
       "median_views": 2365,
       "uploads_30d": 20,
-      "views_30d": 61454,
+      "views_30d": 61459,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
@@ -285,7 +285,7 @@ window.DATA = {
         },
         {
           "title": "제시어가 \"잘생겼다\"일 때 BTS 진에게 생기는 일ㅋㅋ #방탄소년단 #bts #진 #지민",
-          "views": 9793,
+          "views": 9797,
           "date": "2026-11-30",
           "duration": 22,
           "url": "https://www.youtube.com/watch?v=IQM6rChB8l0"
@@ -315,7 +315,7 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "BTS 진이 만든 로고 멘보샤 뒤집으면 생기는 일ㅋㅋ #방탄소년단 #bts #진",
-          "views": 68,
+          "views": 69,
           "date": "2026-12-03",
           "duration": 27,
           "url": "https://www.youtube.com/watch?v=gXtkFzcMuIk"
@@ -364,7 +364,7 @@ window.DATA = {
         },
         {
           "title": "제시어가 \"잘생겼다\"일 때 BTS 진에게 생기는 일ㅋㅋ #방탄소년단 #bts #진 #지민",
-          "views": 9793,
+          "views": 9797,
           "date": "2026-11-30",
           "duration": 22,
           "url": "https://www.youtube.com/watch?v=IQM6rChB8l0"
@@ -384,11 +384,11 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=jp9EojYMm3E"
         }
       ],
-      "analyzed_at": "2026-12-07 06:26",
+      "analyzed_at": "2026-12-07 07:28",
       "subs_delta": null
     }
   ],
-  "generated_at": "2026-12-07 06:25",
+  "generated_at": "2026-12-07 07:27",
   "videos": [
     {
       "date": "2026-09-29",
@@ -436,7 +436,7 @@ window.DATA = {
       "date": "2026-09-22",
       "channel": "숏츠시작",
       "title": "홀로 자란 소년이 톱모델 배정남이 되기까지, 20년 만에 찾은 할머니",
-      "views": 10215,
+      "views": 10216,
       "url": "https://www.youtube.com/watch?v=wjkIvwsKtHE"
     },
     {
@@ -485,7 +485,7 @@ window.DATA = {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 119441,
+      "views": 119671,
       "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
     },
     {
@@ -499,7 +499,7 @@ window.DATA = {
       "date": "2026-12-05",
       "channel": "이슈브리핑",
       "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 36861,
+      "views": 37155,
       "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
     },
     {
@@ -513,14 +513,14 @@ window.DATA = {
       "date": "2026-12-06",
       "channel": "이슈브리핑",
       "title": "뮤비 찍는 내내 서로 주인공인 줄 알았던 리센느ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 22413,
+      "views": 22845,
       "url": "https://www.youtube.com/watch?v=prhEG9gqWVo"
     },
     {
       "date": "2026-12-06",
       "channel": "이슈브리핑",
       "title": "냉면 국물을 식초로 바꾼다는 리센느 미나미의 입맛ㅋㅋ #리센느 #RESCENE #미나미",
-      "views": 8072,
+      "views": 8671,
       "url": "https://www.youtube.com/watch?v=UFtEtU1hT14"
     },
     {
@@ -534,14 +534,14 @@ window.DATA = {
       "date": "2026-12-03",
       "channel": "이슈브리핑",
       "title": "녹음 중 진성이 안 나오자 리센느 원이가 받은 특훈ㅋㅋ #리센느 #RESCENE #원이",
-      "views": 722,
+      "views": 724,
       "url": "https://www.youtube.com/watch?v=asFPDXF0JPQ"
     },
     {
       "date": "2026-12-03",
       "channel": "이슈브리핑",
       "title": "무서운 거 타러 간다더니 리센느 제나가 고른 놀이기구ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 5600,
+      "views": 5624,
       "url": "https://www.youtube.com/watch?v=T-fvhTAUicM"
     },
     {
@@ -555,7 +555,7 @@ window.DATA = {
       "date": "2026-12-01",
       "channel": "이슈브리핑",
       "title": "멤버들 주려고 만든 케이크에 리센느 리브가 적은 한마디ㅋㅋ #리센느 #RESCENE #리브",
-      "views": 7032,
+      "views": 7037,
       "url": "https://www.youtube.com/watch?v=_RS8mtXfoCs"
     },
     {
@@ -576,7 +576,7 @@ window.DATA = {
       "date": "2026-11-30",
       "channel": "해외반응픽",
       "title": "제시어가 \"잘생겼다\"일 때 BTS 진에게 생기는 일ㅋㅋ #방탄소년단 #bts #진 #지민",
-      "views": 9793,
+      "views": 9797,
       "url": "https://www.youtube.com/watch?v=IQM6rChB8l0"
     },
     {
@@ -604,7 +604,7 @@ window.DATA = {
       "date": "2026-12-03",
       "channel": "해외반응픽",
       "title": "BTS 진이 만든 로고 멘보샤 뒤집으면 생기는 일ㅋㅋ #방탄소년단 #bts #진",
-      "views": 68,
+      "views": 69,
       "url": "https://www.youtube.com/watch?v=gXtkFzcMuIk"
     },
     {
