@@ -6,7 +6,7 @@ window.DATA = {
       "url": "https://youtube.com/@shortsstart26",
       "name": "숏츠시작",
       "channel_id": "UCO6p7TPmjQ1lqC0PjW9F0Ag",
-      "subscribers": null,
+      "subscribers": 42100,
       "sampled": 20,
       "avg_views": 67136,
       "median_views": 9174,
@@ -122,31 +122,31 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=Z_YEkoJ5jO8"
         }
       ],
-      "analyzed_at": "2026-12-06 20:00",
-      "subs_delta": null
+      "analyzed_at": "2026-12-06 21:02",
+      "subs_delta": 0
     },
     {
       "url": "https://youtube.com/channel/UC29M9AGVR19NtIrAHsjx-XA",
       "name": "이슈브리핑",
       "channel_id": "UC29M9AGVR19NtIrAHsjx-XA",
-      "subscribers": 9750,
+      "subscribers": null,
       "sampled": 20,
-      "avg_views": 15337,
-      "median_views": 4252,
+      "avg_views": 15457,
+      "median_views": 4404,
       "uploads_30d": 20,
-      "views_30d": 306756,
+      "views_30d": 309141,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 114893,
+          "views": 115407,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
         },
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 66690,
+          "views": 66736,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
@@ -160,7 +160,7 @@ window.DATA = {
         },
         {
           "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 30156,
+          "views": 30831,
           "date": "2026-12-05",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
@@ -176,21 +176,21 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "냉면 국물을 식초로 바꾼다는 리센느 미나미의 입맛ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 828,
+          "views": 1083,
           "date": "2026-12-06",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=UFtEtU1hT14"
         },
         {
           "title": "뮤비 찍는 내내 서로 주인공인 줄 알았던 리센느ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 5026,
+          "views": 5897,
           "date": "2026-12-06",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=prhEG9gqWVo"
         },
         {
           "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 30156,
+          "views": 30831,
           "date": "2026-12-05",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
@@ -204,7 +204,7 @@ window.DATA = {
         },
         {
           "title": "녹음 중 진성이 안 나오자 리센느 원이가 받은 특훈ㅋㅋ #리센느 #RESCENE #원이",
-          "views": 718,
+          "views": 719,
           "date": "2026-12-03",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=asFPDXF0JPQ"
@@ -218,7 +218,7 @@ window.DATA = {
         },
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 114893,
+          "views": 115407,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
@@ -232,7 +232,7 @@ window.DATA = {
         },
         {
           "title": "멤버들 주려고 만든 케이크에 리센느 리브가 적은 한마디ㅋㅋ #리센느 #RESCENE #리브",
-          "views": 6955,
+          "views": 6978,
           "date": "2026-12-01",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=_RS8mtXfoCs"
@@ -245,8 +245,8 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=hq-W_C295Eo"
         }
       ],
-      "analyzed_at": "2026-12-06 20:01",
-      "subs_delta": 0
+      "analyzed_at": "2026-12-06 21:03",
+      "subs_delta": null
     },
     {
       "url": "https://youtube.com/@viewpoint-q9y",
@@ -261,19 +261,19 @@ window.DATA = {
       "shorts_ratio": 0,
       "top_videos": [],
       "recent_videos": [],
-      "analyzed_at": "2026-12-06 20:01",
+      "analyzed_at": "2026-12-06 21:03",
       "subs_delta": null
     },
     {
       "url": "https://www.youtube.com/@해외반응픽",
       "name": "해외반응픽",
       "channel_id": "UC-bwcXoKPzMsfEBs1EvO3oA",
-      "subscribers": 3690,
+      "subscribers": null,
       "sampled": 20,
       "avg_views": 3067,
       "median_views": 2363,
       "uploads_30d": 20,
-      "views_30d": 61352,
+      "views_30d": 61356,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
@@ -299,7 +299,7 @@ window.DATA = {
         },
         {
           "title": "진행 맡은 뷔가 말문이 막히자 BTS 진이 대신 한 설명ㅋㅋ #방탄소년단 #bts #뷔 #진",
-          "views": 4775,
+          "views": 4776,
           "date": "2026-11-29",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=jp9EojYMm3E"
@@ -322,7 +322,7 @@ window.DATA = {
         },
         {
           "title": "후배들이 BTS 진에게 내민 뽀뽀 아니면 집 방문ㅋㅋ #방탄소년단 #bts #진 #달려라석진",
-          "views": 130,
+          "views": 133,
           "date": "2026-12-02",
           "duration": 26,
           "url": "https://www.youtube.com/watch?v=51Bd9pxlVgs"
@@ -378,17 +378,17 @@ window.DATA = {
         },
         {
           "title": "진행 맡은 뷔가 말문이 막히자 BTS 진이 대신 한 설명ㅋㅋ #방탄소년단 #bts #뷔 #진",
-          "views": 4775,
+          "views": 4776,
           "date": "2026-11-29",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=jp9EojYMm3E"
         }
       ],
-      "analyzed_at": "2026-12-06 20:01",
-      "subs_delta": 0
+      "analyzed_at": "2026-12-06 21:03",
+      "subs_delta": null
     }
   ],
-  "generated_at": "2026-12-06 20:00",
+  "generated_at": "2026-12-06 21:02",
   "videos": [
     {
       "date": "2026-09-29",
@@ -485,14 +485,14 @@ window.DATA = {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 114893,
+      "views": 115407,
       "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
     },
     {
       "date": "2026-11-28",
       "channel": "이슈브리핑",
       "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-      "views": 66690,
+      "views": 66736,
       "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
     },
     {
@@ -506,7 +506,7 @@ window.DATA = {
       "date": "2026-12-05",
       "channel": "이슈브리핑",
       "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 30156,
+      "views": 30831,
       "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
     },
     {
@@ -520,14 +520,14 @@ window.DATA = {
       "date": "2026-12-06",
       "channel": "이슈브리핑",
       "title": "냉면 국물을 식초로 바꾼다는 리센느 미나미의 입맛ㅋㅋ #리센느 #RESCENE #미나미",
-      "views": 828,
+      "views": 1083,
       "url": "https://www.youtube.com/watch?v=UFtEtU1hT14"
     },
     {
       "date": "2026-12-06",
       "channel": "이슈브리핑",
       "title": "뮤비 찍는 내내 서로 주인공인 줄 알았던 리센느ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 5026,
+      "views": 5897,
       "url": "https://www.youtube.com/watch?v=prhEG9gqWVo"
     },
     {
@@ -541,7 +541,7 @@ window.DATA = {
       "date": "2026-12-03",
       "channel": "이슈브리핑",
       "title": "녹음 중 진성이 안 나오자 리센느 원이가 받은 특훈ㅋㅋ #리센느 #RESCENE #원이",
-      "views": 718,
+      "views": 719,
       "url": "https://www.youtube.com/watch?v=asFPDXF0JPQ"
     },
     {
@@ -562,7 +562,7 @@ window.DATA = {
       "date": "2026-12-01",
       "channel": "이슈브리핑",
       "title": "멤버들 주려고 만든 케이크에 리센느 리브가 적은 한마디ㅋㅋ #리센느 #RESCENE #리브",
-      "views": 6955,
+      "views": 6978,
       "url": "https://www.youtube.com/watch?v=_RS8mtXfoCs"
     },
     {
@@ -597,7 +597,7 @@ window.DATA = {
       "date": "2026-11-29",
       "channel": "해외반응픽",
       "title": "진행 맡은 뷔가 말문이 막히자 BTS 진이 대신 한 설명ㅋㅋ #방탄소년단 #bts #뷔 #진",
-      "views": 4775,
+      "views": 4776,
       "url": "https://www.youtube.com/watch?v=jp9EojYMm3E"
     },
     {
@@ -618,7 +618,7 @@ window.DATA = {
       "date": "2026-12-02",
       "channel": "해외반응픽",
       "title": "후배들이 BTS 진에게 내민 뽀뽀 아니면 집 방문ㅋㅋ #방탄소년단 #bts #진 #달려라석진",
-      "views": 130,
+      "views": 133,
       "url": "https://www.youtube.com/watch?v=51Bd9pxlVgs"
     },
     {
