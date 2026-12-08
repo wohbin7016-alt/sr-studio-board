@@ -8,7 +8,7 @@ window.DATA = {
       "channel_id": "UCO6p7TPmjQ1lqC0PjW9F0Ag",
       "subscribers": 42100,
       "sampled": 20,
-      "avg_views": 67138,
+      "avg_views": 67139,
       "median_views": 9175,
       "uploads_30d": 0,
       "views_30d": 0,
@@ -16,7 +16,7 @@ window.DATA = {
       "top_videos": [
         {
           "title": "오디션 1등들만 모았더니, 1등 중의 1등은 반전이었다",
-          "views": 1105773,
+          "views": 1105779,
           "date": "2026-09-29",
           "duration": 93,
           "url": "https://www.youtube.com/watch?v=qEaA7Bxu2pA"
@@ -53,7 +53,7 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "오디션 1등들만 모았더니, 1등 중의 1등은 반전이었다",
-          "views": 1105773,
+          "views": 1105779,
           "date": "2026-09-29",
           "duration": 93,
           "url": "https://www.youtube.com/watch?v=qEaA7Bxu2pA"
@@ -122,45 +122,45 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=Z_YEkoJ5jO8"
         }
       ],
-      "analyzed_at": "2026-12-09 01:11",
+      "analyzed_at": "2026-12-09 02:13",
       "subs_delta": 0
     },
     {
       "url": "https://youtube.com/channel/UC29M9AGVR19NtIrAHsjx-XA",
       "name": "이슈브리핑",
       "channel_id": "UC29M9AGVR19NtIrAHsjx-XA",
-      "subscribers": null,
+      "subscribers": 9760,
       "sampled": 20,
-      "avg_views": 20533,
+      "avg_views": 20749,
       "median_views": 6655,
       "uploads_30d": 20,
-      "views_30d": 410679,
+      "views_30d": 414984,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 142009,
+          "views": 142938,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
         },
         {
           "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-          "views": 68017,
+          "views": 68069,
           "date": "2026-11-28",
           "duration": 34,
           "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
         },
         {
           "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 42956,
+          "views": 43005,
           "date": "2026-12-05",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
         },
         {
           "title": "단발이 잘 어울린다고 칭찬하자 대성을 견제한 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 36199,
+          "views": 36443,
           "date": "2026-12-07",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=gxbdZySkTIA"
@@ -176,35 +176,35 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "갸루로 변신한 딸을 본 리센느 미나미 엄마 반응ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 2051,
+          "views": 2385,
           "date": "2026-12-08",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=UpqpdpqE0Ac"
         },
         {
           "title": "일본인 멤버에게 한국어 발음을 지적받은 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 18309,
+          "views": 20904,
           "date": "2026-12-08",
           "duration": 30,
           "url": "https://www.youtube.com/watch?v=_sXLI8e33TU"
         },
         {
           "title": "단발이 잘 어울린다고 칭찬하자 대성을 견제한 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 36199,
+          "views": 36443,
           "date": "2026-12-07",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=gxbdZySkTIA"
         },
         {
           "title": "예산 넘는 가방을 포기하자 리센느 원이가 한 일ㅋㅋ #리센느 #RESCENE #원이",
-          "views": 10880,
+          "views": 10936,
           "date": "2026-12-07",
           "duration": 26,
           "url": "https://www.youtube.com/watch?v=rjAAG5Gxy5s"
         },
         {
           "title": "냉면 국물을 식초로 바꾼다는 리센느 미나미의 입맛ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 27638,
+          "views": 27683,
           "date": "2026-12-06",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=UFtEtU1hT14"
@@ -218,7 +218,7 @@ window.DATA = {
         },
         {
           "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 42956,
+          "views": 43005,
           "date": "2026-12-05",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
@@ -239,14 +239,14 @@ window.DATA = {
         },
         {
           "title": "무서운 거 타러 간다더니 리센느 제나가 고른 놀이기구ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 6209,
+          "views": 6210,
           "date": "2026-12-03",
           "duration": 25,
           "url": "https://www.youtube.com/watch?v=T-fvhTAUicM"
         }
       ],
-      "analyzed_at": "2026-12-09 01:11",
-      "subs_delta": null
+      "analyzed_at": "2026-12-09 02:13",
+      "subs_delta": 0
     },
     {
       "url": "https://youtube.com/@viewpoint-q9y",
@@ -261,19 +261,19 @@ window.DATA = {
       "shorts_ratio": 0,
       "top_videos": [],
       "recent_videos": [],
-      "analyzed_at": "2026-12-09 01:11",
+      "analyzed_at": "2026-12-09 02:13",
       "subs_delta": 0
     },
     {
       "url": "https://www.youtube.com/@해외반응픽",
       "name": "해외반응픽",
       "channel_id": "UC-bwcXoKPzMsfEBs1EvO3oA",
-      "subscribers": 3690,
+      "subscribers": null,
       "sampled": 20,
       "avg_views": 3084,
       "median_views": 2376,
       "uploads_30d": 20,
-      "views_30d": 61697,
+      "views_30d": 61696,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
@@ -384,17 +384,17 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=jp9EojYMm3E"
         }
       ],
-      "analyzed_at": "2026-12-09 01:12",
-      "subs_delta": 0
+      "analyzed_at": "2026-12-09 02:14",
+      "subs_delta": null
     }
   ],
-  "generated_at": "2026-12-09 01:11",
+  "generated_at": "2026-12-09 02:13",
   "videos": [
     {
       "date": "2026-09-29",
       "channel": "숏츠시작",
       "title": "오디션 1등들만 모았더니, 1등 중의 1등은 반전이었다",
-      "views": 1105773,
+      "views": 1105779,
       "url": "https://www.youtube.com/watch?v=qEaA7Bxu2pA"
     },
     {
@@ -485,28 +485,28 @@ window.DATA = {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 142009,
+      "views": 142938,
       "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
     },
     {
       "date": "2026-11-28",
       "channel": "이슈브리핑",
       "title": "나 완전 테토라는 리브에게 리센느 멤버들 반응ㅋㅋ #리센느 #rescene #리브",
-      "views": 68017,
+      "views": 68069,
       "url": "https://www.youtube.com/watch?v=EqYFb61VQnw"
     },
     {
       "date": "2026-12-05",
       "channel": "이슈브리핑",
       "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 42956,
+      "views": 43005,
       "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
     },
     {
       "date": "2026-12-07",
       "channel": "이슈브리핑",
       "title": "단발이 잘 어울린다고 칭찬하자 대성을 견제한 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 36199,
+      "views": 36443,
       "url": "https://www.youtube.com/watch?v=gxbdZySkTIA"
     },
     {
@@ -520,28 +520,28 @@ window.DATA = {
       "date": "2026-12-08",
       "channel": "이슈브리핑",
       "title": "갸루로 변신한 딸을 본 리센느 미나미 엄마 반응ㅋㅋ #리센느 #RESCENE #미나미",
-      "views": 2051,
+      "views": 2385,
       "url": "https://www.youtube.com/watch?v=UpqpdpqE0Ac"
     },
     {
       "date": "2026-12-08",
       "channel": "이슈브리핑",
       "title": "일본인 멤버에게 한국어 발음을 지적받은 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 18309,
+      "views": 20904,
       "url": "https://www.youtube.com/watch?v=_sXLI8e33TU"
     },
     {
       "date": "2026-12-07",
       "channel": "이슈브리핑",
       "title": "예산 넘는 가방을 포기하자 리센느 원이가 한 일ㅋㅋ #리센느 #RESCENE #원이",
-      "views": 10880,
+      "views": 10936,
       "url": "https://www.youtube.com/watch?v=rjAAG5Gxy5s"
     },
     {
       "date": "2026-12-06",
       "channel": "이슈브리핑",
       "title": "냉면 국물을 식초로 바꾼다는 리센느 미나미의 입맛ㅋㅋ #리센느 #RESCENE #미나미",
-      "views": 27638,
+      "views": 27683,
       "url": "https://www.youtube.com/watch?v=UFtEtU1hT14"
     },
     {
@@ -562,7 +562,7 @@ window.DATA = {
       "date": "2026-12-03",
       "channel": "이슈브리핑",
       "title": "무서운 거 타러 간다더니 리센느 제나가 고른 놀이기구ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 6209,
+      "views": 6210,
       "url": "https://www.youtube.com/watch?v=T-fvhTAUicM"
     },
     {
