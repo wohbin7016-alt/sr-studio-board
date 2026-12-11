@@ -122,52 +122,52 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=Z_YEkoJ5jO8"
         }
       ],
-      "analyzed_at": "2026-12-11 10:58",
+      "analyzed_at": "2026-12-11 12:00",
       "subs_delta": 0
     },
     {
       "url": "https://youtube.com/channel/UC29M9AGVR19NtIrAHsjx-XA",
       "name": "이슈브리핑",
       "channel_id": "UC29M9AGVR19NtIrAHsjx-XA",
-      "subscribers": 9790,
+      "subscribers": 9800,
       "sampled": 20,
-      "avg_views": 25951,
-      "median_views": 20005,
+      "avg_views": 26074,
+      "median_views": 20667,
       "uploads_30d": 20,
-      "views_30d": 519033,
+      "views_30d": 521487,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
           "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-          "views": 171356,
+          "views": 171532,
           "date": "2026-12-02",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
         },
         {
           "title": "단발이 잘 어울린다고 칭찬하자 대성을 견제한 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 44106,
+          "views": 44114,
           "date": "2026-12-07",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=gxbdZySkTIA"
         },
         {
           "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 43102,
+          "views": 43107,
           "date": "2026-12-05",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
         },
         {
           "title": "재킷 촬영 날 김밥을 먹어 버린 리센느 미나미의 결론ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 35093,
+          "views": 35124,
           "date": "2026-12-09",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=qRHgYpQpMzI"
         },
         {
           "title": "냉면 국물을 식초로 바꾼다는 리센느 미나미의 입맛ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 34714,
+          "views": 34722,
           "date": "2026-12-06",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=UFtEtU1hT14"
@@ -176,28 +176,28 @@ window.DATA = {
       "recent_videos": [
         {
           "title": "돈 많다며 놀자는 효연 선배를 리센느가 거절하는 법ㅋㅋ #리센느 #RESCENE #효연",
-          "views": 17642,
+          "views": 18965,
           "date": "2026-12-10",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=K5406aNXUI8"
         },
         {
           "title": "엄마로 변장한 리센느에게 나이와 고향을 물으면 생기는 일ㅋㅋ #리센느 #RESCENE #원이",
-          "views": 23527,
+          "views": 24187,
           "date": "2026-12-10",
           "duration": 26,
           "url": "https://www.youtube.com/watch?v=2V5BTSvcxG0"
         },
         {
           "title": "불만 좀 말해 달라는 PD 앞에서 햇살이 되어 버린 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 24904,
+          "views": 25062,
           "date": "2026-12-09",
           "duration": 28,
           "url": "https://www.youtube.com/watch?v=Rr5KI3q55kM"
         },
         {
           "title": "재킷 촬영 날 김밥을 먹어 버린 리센느 미나미의 결론ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 35093,
+          "views": 35124,
           "date": "2026-12-09",
           "duration": 23,
           "url": "https://www.youtube.com/watch?v=qRHgYpQpMzI"
@@ -211,28 +211,28 @@ window.DATA = {
         },
         {
           "title": "일본인 멤버에게 한국어 발음을 지적받은 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 30117,
+          "views": 30172,
           "date": "2026-12-08",
           "duration": 30,
           "url": "https://www.youtube.com/watch?v=_sXLI8e33TU"
         },
         {
           "title": "단발이 잘 어울린다고 칭찬하자 대성을 견제한 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-          "views": 44106,
+          "views": 44114,
           "date": "2026-12-07",
           "duration": 24,
           "url": "https://www.youtube.com/watch?v=gxbdZySkTIA"
         },
         {
           "title": "예산 넘는 가방을 포기하자 리센느 원이가 한 일ㅋㅋ #리센느 #RESCENE #원이",
-          "views": 13570,
+          "views": 13599,
           "date": "2026-12-07",
           "duration": 26,
           "url": "https://www.youtube.com/watch?v=rjAAG5Gxy5s"
         },
         {
           "title": "냉면 국물을 식초로 바꾼다는 리센느 미나미의 입맛ㅋㅋ #리센느 #RESCENE #미나미",
-          "views": 34714,
+          "views": 34722,
           "date": "2026-12-06",
           "duration": 29,
           "url": "https://www.youtube.com/watch?v=UFtEtU1hT14"
@@ -245,8 +245,8 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=prhEG9gqWVo"
         }
       ],
-      "analyzed_at": "2026-12-11 10:58",
-      "subs_delta": 0
+      "analyzed_at": "2026-12-11 12:00",
+      "subs_delta": 10
     },
     {
       "url": "https://youtube.com/@viewpoint-q9y",
@@ -261,7 +261,7 @@ window.DATA = {
       "shorts_ratio": 0,
       "top_videos": [],
       "recent_videos": [],
-      "analyzed_at": "2026-12-11 10:58",
+      "analyzed_at": "2026-12-11 12:00",
       "subs_delta": 0
     },
     {
@@ -273,7 +273,7 @@ window.DATA = {
       "avg_views": 2484,
       "median_views": 2240,
       "uploads_30d": 20,
-      "views_30d": 49686,
+      "views_30d": 49692,
       "shorts_ratio": 1.0,
       "top_videos": [
         {
@@ -350,7 +350,7 @@ window.DATA = {
         },
         {
           "title": "당근 옷 사진에 해명하라고 하자 BTS 정국의 대답ㅋㅋ #방탄소년단 #bts #정국",
-          "views": 2431,
+          "views": 2437,
           "date": "2026-12-01",
           "duration": 22,
           "url": "https://www.youtube.com/watch?v=C7tR61Rk9j8"
@@ -384,11 +384,11 @@ window.DATA = {
           "url": "https://www.youtube.com/watch?v=IQM6rChB8l0"
         }
       ],
-      "analyzed_at": "2026-12-11 10:59",
+      "analyzed_at": "2026-12-11 12:01",
       "subs_delta": 0
     }
   ],
-  "generated_at": "2026-12-11 10:58",
+  "generated_at": "2026-12-11 12:00",
   "videos": [
     {
       "date": "2026-09-29",
@@ -485,56 +485,56 @@ window.DATA = {
       "date": "2026-12-02",
       "channel": "이슈브리핑",
       "title": "언니가 하나 사라고 하자 리센느 제나의 반응ㅋㅋ #리센느 #RESCENE #제나",
-      "views": 171356,
+      "views": 171532,
       "url": "https://www.youtube.com/watch?v=oDXjhMpLly4"
     },
     {
       "date": "2026-12-07",
       "channel": "이슈브리핑",
       "title": "단발이 잘 어울린다고 칭찬하자 대성을 견제한 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 44106,
+      "views": 44114,
       "url": "https://www.youtube.com/watch?v=gxbdZySkTIA"
     },
     {
       "date": "2026-12-05",
       "channel": "이슈브리핑",
       "title": "자고 일어난 메이 볼에 생긴 것 리브는 머리카락인 줄 알았다ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 43102,
+      "views": 43107,
       "url": "https://www.youtube.com/watch?v=p9mUBM8QUiw"
     },
     {
       "date": "2026-12-09",
       "channel": "이슈브리핑",
       "title": "재킷 촬영 날 김밥을 먹어 버린 리센느 미나미의 결론ㅋㅋ #리센느 #RESCENE #미나미",
-      "views": 35093,
+      "views": 35124,
       "url": "https://www.youtube.com/watch?v=qRHgYpQpMzI"
     },
     {
       "date": "2026-12-06",
       "channel": "이슈브리핑",
       "title": "냉면 국물을 식초로 바꾼다는 리센느 미나미의 입맛ㅋㅋ #리센느 #RESCENE #미나미",
-      "views": 34714,
+      "views": 34722,
       "url": "https://www.youtube.com/watch?v=UFtEtU1hT14"
     },
     {
       "date": "2026-12-10",
       "channel": "이슈브리핑",
       "title": "돈 많다며 놀자는 효연 선배를 리센느가 거절하는 법ㅋㅋ #리센느 #RESCENE #효연",
-      "views": 17642,
+      "views": 18965,
       "url": "https://www.youtube.com/watch?v=K5406aNXUI8"
     },
     {
       "date": "2026-12-10",
       "channel": "이슈브리핑",
       "title": "엄마로 변장한 리센느에게 나이와 고향을 물으면 생기는 일ㅋㅋ #리센느 #RESCENE #원이",
-      "views": 23527,
+      "views": 24187,
       "url": "https://www.youtube.com/watch?v=2V5BTSvcxG0"
     },
     {
       "date": "2026-12-09",
       "channel": "이슈브리핑",
       "title": "불만 좀 말해 달라는 PD 앞에서 햇살이 되어 버린 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 24904,
+      "views": 25062,
       "url": "https://www.youtube.com/watch?v=Rr5KI3q55kM"
     },
     {
@@ -548,14 +548,14 @@ window.DATA = {
       "date": "2026-12-08",
       "channel": "이슈브리핑",
       "title": "일본인 멤버에게 한국어 발음을 지적받은 리센느 메이ㅋㅋ #리센느 #RESCENE #메이",
-      "views": 30117,
+      "views": 30172,
       "url": "https://www.youtube.com/watch?v=_sXLI8e33TU"
     },
     {
       "date": "2026-12-07",
       "channel": "이슈브리핑",
       "title": "예산 넘는 가방을 포기하자 리센느 원이가 한 일ㅋㅋ #리센느 #RESCENE #원이",
-      "views": 13570,
+      "views": 13599,
       "url": "https://www.youtube.com/watch?v=rjAAG5Gxy5s"
     },
     {
@@ -639,7 +639,7 @@ window.DATA = {
       "date": "2026-12-01",
       "channel": "해외반응픽",
       "title": "당근 옷 사진에 해명하라고 하자 BTS 정국의 대답ㅋㅋ #방탄소년단 #bts #정국",
-      "views": 2431,
+      "views": 2437,
       "url": "https://www.youtube.com/watch?v=C7tR61Rk9j8"
     },
     {
